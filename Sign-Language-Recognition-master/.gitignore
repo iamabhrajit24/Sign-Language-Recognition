@@ -1,0 +1,54 @@
+# Virtual Environment (local dependencies)
+venv/
+env/
+ENV/
+.venv
+
+# Python cached files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# TensorFlow & Model files - exclude to reduce repo size
+*.h5
+*.hdf5
+*.tflite
+*.pb
+
+# Training data - exclude (too large)
+keypoint.csv
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE-specific
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+temp_model.keras
